@@ -1,0 +1,7 @@
+services:
+  webserver:
+    image: nginx
+    ports:
+      - "8081:80"
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html
